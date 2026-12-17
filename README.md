@@ -1,79 +1,26 @@
-### Hi there 👋
+# Joseph John
 
-### My name is Joseph John.
+**DevOps Engineer at NCCC** · Abuja, Nigeria
 
-<strong>I love computers👨🏾‍💻👨🏾‍💻</strong> <br>
+I take applications from a developer's laptop to production and keep them running. At NCCC I built the private cloud that 13 live applications now run on.
 
+[LinkedIn](https://www.linkedin.com/in/josephjohn-ali/) · [Instagram](https://www.instagram.com/iam.josephjohn) · [LeetCode](https://leetcode.com/eriteria/) · [HackerRank](https://www.hackerrank.com/joseph_john_ali1) · [Codewars](https://www.codewars.com/users/Eriteria)
 
+## What I can do
 
-## Computer Engineering Ethusiast 🚀
+- **Private cloud:** from bare servers to a running platform, with OpenStack and Ceph
+- **Infrastructure as code:** environments you can review and rebuild, with OpenTofu and Ansible
+- **CI/CD:** pipelines that test, scan, deploy and roll back web and mobile apps, with GitLab CI and Docker
+- **Migrations:** live systems moved with their data, a rehearsed switch and a way back
+- **Single sign-on:** one login across apps, with two-step verification and passkeys, using Keycloak
+- **Monitoring:** metrics, logs, traces and useful alerts, with Prometheus, Grafana, Loki and Tempo
+- **Backend development:** APIs and internal tools in Python, with Django and Flask
 
-- 🎇 Interested in Backend web development (Springboot, Django & Flask), devops, electronics engineering and music.
-- 👯 I’m looking to collaborate on anything interesting.
-<!-- - ⚡Fun fact: . -->
+![Linux, Docker, Ansible, GitLab, Prometheus, Grafana, Nginx, PostgreSQL, Redis, RabbitMQ, Python, Django, Flask, Bash](https://skillicons.dev/icons?i=linux,docker,ansible,gitlab,prometheus,grafana,nginx,postgres,redis,rabbitmq,python,django,flask,bash)
 
+## Projects
 
-<br />
+- [DreamDwelling](https://github.com/eriteria/dreamdwelling): a real-estate platform with map-based search, built with Django, PostGIS and Next.js
+- [Chat app](https://github.com/eriteria/my-chat-app): real-time chat with Django Channels
 
-### Languages and Tools:
-
-
-<img align="left" width="30px" src="https://github.com/eriteria/eriteria/blob/main/images/c.png" />
-<img align="left" width="30px" src="https://github.com/eriteria/eriteria/blob/main/images/cpp.png" />
-<img align="left"  width="30px" src="https://github.com/eriteria/eriteria/blob/main/images/python.jpg" />
-<img align="left" width="30px" src="https://github.com/eriteria/eriteria/blob/main/images/flask.png" />
-<img align="left" width="30px" src="https://github.com/eriteria/eriteria/blob/main/images/ubuntu.png" />
-<img align="left" width="30px" src="https://github.com/eriteria/eriteria/blob/main/images/git.png" />
-<img align="left" width="30px" src="https://github.com/eriteria/eriteria/blob/main/images/django.png" />
-<img align="left" width="30px" src="https://swimburger.net/media/fbqnp2ie/azure.svg" />
-
-
-
-
-
-
-<br />
-<br />
-
-
-
-### Competitive Programming Handles:
-
-<a href="https://www.hackerrank.com/joseph_john_ali1" target="_blank"><img align="left" width="22px" src="https://github.com/eriteria/eriteria/blob/main/images/hackerrank.png" /> </a>
-
-<a href="https://www.codewars.com/users/Eriteria" target="_blank"><img align="left" width="22px" src="https://github.com/eriteria/eriteria/blob/main/images/codewars.png" /> </a>
-
-<a href="https://leetcode.com/eriteria/" target="_blank"><img align="left" width="22px" src="https://github.com/eriteria/eriteria/blob/main/images/leetcode.png" /> </a>
-
-
-
-
-<br /><br />
-
-
-
-
-[![Linkedin](https://img.shields.io/badge/LinkedIn-blue.svg?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/josephjohn-ali/)
-[![Instagram](https://img.shields.io/badge/Instagram-gray.svg?style=for-the-badge&logo=instagram)](https://www.instagram.com/iam.josephjohn)
-
-
-
-<details>
-  <summary>:zap: GitHub Stats</summary>
-
-<p align="center" height='130px'> <img src="https://github-readme-stats.vercel.app/api?username=eriteria&show_icons=true&hide_title=true&include_all_commits=true&line_height=21&count_private=true" alt="eriteria"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eriteria&layout=compact&show_icons=true&hide_title=true" /> </p>
-  </p>
-</details>
-
-<!--
-<h3 align="center">🎧 I'm currently vibing to</h3>
-<p align="center"> <img src="https://spotify-github-profile.vercel.app/api/view?uid=02wzmdpvlvhefquics3fkyn5u&cover_image=true&theme=default" alt="spotify"/></p>
-<br />
-<br />
--->
-
-<!--
-[![pass](https://github-readme-stats.vercel.app/api/pin/?username=eriteria&repo=pass&show_owner=true)](https://github.com/eriteria/pass)
--->
-
-
+Away from work I'm into electronics and music.
