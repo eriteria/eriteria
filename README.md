@@ -1,6 +1,6 @@
 # Hi, I'm Joseph John 👋
 
-**DevOps Engineer at NCCC** · Abuja, Nigeria
+**DevOps Engineer** · Abuja, Nigeria
 
 <p>
   <a href="https://www.linkedin.com/in/josephjohn-ali/"><img src="images/logos/linkedin.svg" width="30" height="30" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
@@ -10,7 +10,7 @@
   <a href="https://www.codewars.com/users/Eriteria"><img src="images/logos/codewars.svg" width="30" height="30" alt="Codewars" title="Codewars" /></a>
 </p>
 
-I take applications from a developer's laptop to production and keep them running. At NCCC I built the private cloud that multiple live apps now run on.
+I take applications from a developer's laptop to production and keep them running. I built the private cloud that multiple live apps now run on.
 
 🌐 **See my work, blog and CV: [eriteria.github.io](https://eriteria.github.io)**
 
