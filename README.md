@@ -1,18 +1,16 @@
-<p align="center">
-  <img src="images/banner.svg" width="100%" alt="Joseph John, DevOps Engineer: from laptop, through test, scan and deploy, to live" />
+# Hi, I'm Joseph John 👋
+
+**DevOps Engineer at NCCC** · Abuja, Nigeria
+
+<p>
+  <a href="https://www.linkedin.com/in/josephjohn-ali/"><img src="images/logos/linkedin.svg" width="30" height="30" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/iam.josephjohn"><img src="images/logos/instagram.svg" width="30" height="30" alt="Instagram" title="Instagram" /></a>&nbsp;&nbsp;
+  <a href="https://leetcode.com/eriteria/"><img src="images/logos/leetcode.svg" width="30" height="30" alt="LeetCode" title="LeetCode" /></a>&nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/joseph_john_ali1"><img src="images/logos/hackerrank.svg" width="30" height="30" alt="HackerRank" title="HackerRank" /></a>&nbsp;&nbsp;
+  <a href="https://www.codewars.com/users/Eriteria"><img src="images/logos/codewars.svg" width="30" height="30" alt="Codewars" title="Codewars" /></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/josephjohn-ali/"><img src="images/links/linkedin.svg" height="36" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/iam.josephjohn"><img src="images/links/instagram.svg" height="36" alt="Instagram" /></a>
-  <a href="https://leetcode.com/eriteria/"><img src="images/links/leetcode.svg" height="36" alt="LeetCode" /></a>
-  <a href="https://www.hackerrank.com/joseph_john_ali1"><img src="images/links/hackerrank.svg" height="36" alt="HackerRank" /></a>
-  <a href="https://www.codewars.com/users/Eriteria"><img src="images/links/codewars.svg" height="36" alt="Codewars" /></a>
-</p>
-
-### Hi, I'm Joseph 👋
-
-I'm a **DevOps Engineer at NCCC** in Abuja, Nigeria. I take applications from a developer's laptop to production and keep them running. At NCCC I built the private cloud that multiple live apps now run on.
+I take applications from a developer's laptop to production and keep them running. At NCCC I built the private cloud that multiple live apps now run on.
 
 ## ⚡ What I can do
 
